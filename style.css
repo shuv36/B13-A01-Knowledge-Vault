@@ -165,17 +165,87 @@ nav .logo{
 
 }
 
-#ghhg{
-    background-color: #FBFBFB;
-  
+
+
+.secent-section{
+
+    font-size: large;
+    margin: 0 500px;
+    
 }
 
-.ar{
+.secent-section p{
+    font-size: small;
+    margin: 0 20px;
+    margin-top: 2px;
+
+}
+
+#car-con .card-contenar{
+
+    width: 322px;
+    height: 300px;
+    border: #FBFBFB;
+    margin-top: 40px;
+    box-shadow: black;
+    
+}
+#car-con .card-contenar .im{
     background-color: #F95555;
-    width: 60px;
-    height: 60px;
+    
+    
     border-radius: 50%;
+    margin-left: 40%;
+    padding: 9px;
+    margin-top: 83px;
+    
 }
 
+#car-con .card-contenar h2{
+    margin-left: 60px;
+    justify-content: center;
+}
 
+#car-con .card-contenar p{
+    margin-left: 30px;
+}
 
+#car-con{
+    margin-left: 55px;
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.therd-containar{
+    display: flex;
+    gap: 50px;
+}
+
+.imggg{
+    margin-left: 120px;
+}
+
+.therd-containar .all-text .par{
+    color: #30B868;
+    margin-top: 20px;
+}
+
+.therd-containar .all-text .your{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 700px;
+    height: 117px;
+    font-weight: bold;
+    font-size: 55px;
+    vertical-align: auto;
+}
+.therd-containar .all-text .chek{
+    margin-top: 32px;
+}
+
+.chek{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
