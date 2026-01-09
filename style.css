@@ -236,7 +236,7 @@ nav .logo{
     margin-bottom: 20px;
     width: 700px;
     height: 117px;
-    font-weight: bold;
+    font-weght: bold;
     font-size: 55px;
     vertical-align: auto;
 }
@@ -248,4 +248,81 @@ nav .logo{
     display: flex;
     gap: 10px;
     align-items: center;
+}
+
+
+.fourth-part{
+    background-color: #F7F6F2;
+    width: 1280px;
+    height: 313px;
+    margin-left: 120px;
+    margin-top: 120px;
+    border-radius: 5px;
+}
+
+.fourth-part .text{
+    margin-left: 350px;
+    padding-top: 80px;
+    font-size: 30px;
+}
+
+ .fourth-part .Join {
+    font-size: 15px;
+    margin-left: 55px;
+    padding-top: 8px;
+ }
+
+#lsb .fourth-part .lastbtn{
+    width: 189px;
+    height: 30px;
+    font-size: 10px;
+    margin-left: 200px;
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    color: white;
+    background: #30B868;
+    display: flex;
+    align-self: center;
+    border-radius: 7px;
+   
+
+}
+#lsb .fourth-part .mn{
+    font-size: small;
+    margin-left: 160px;
+    margin-top: 10px;
+}
+
+footer{
+    background-color: #001931;
+    height: 348px;
+    width: 1600px;
+}
+
+footer .footer-container{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+footer .footer-container .fo{
+    margin-left: 200px;
+    padding-top: 120px;
+    
+}
+footer .footer-container .so{
+   margin-right: 200px;
+    color: #F7F6F2;
+    padding: 145px;
+
+}
+.hr{
+    margin-bottom: 20px;
+}
+.kal{
+    color: white;
+    justify-content: center;
+    margin-left: 600px
+    
 }
