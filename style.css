@@ -1,0 +1,181 @@
+* {
+    margin: 0 ;
+    padding: 0%;
+    box-sizing: border-box;
+    
+}
+
+/* common useing class */
+.wehi{
+    width: 92%;
+    max-width: 1600px;
+}
+
+/* this is useing for button  */
+
+.btn {
+    width: 164px;
+    height: 44px;
+    background-color: #30B868;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+}
+
+/* dot   */
+.dot{
+    width: 14px;
+    height: 14px;
+    background: #22c55e;
+    border-radius: 50%;
+    position: relative; 
+}
+
+.btn2 button{
+    width: 183px;
+    height: 20px;
+    color: #30B868;
+    background-color: white;
+    border: none;
+    border-radius: 1000px;
+
+}
+
+
+/* this is useing for maneg rasio  */
+
+.ratio{
+    margin: 0 auto;
+    
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+    
+}
+
+nav ul{
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+nav .logo{
+    width: 139px ;
+    height: 60px;
+}
+
+#ghgh{
+    background-image: url(./assets/hero-bg.png);
+    width: 1600px;
+    height: 674px;
+    margin: 0 auto;
+    background-repeat: no-repeat;
+
+}
+#ghgh .btn2{
+    padding-top: 155px;
+    
+}
+
+.fist-button{
+    margin: 6px 685px;
+    padding-bottom: 15px;
+
+}
+
+.headline{
+    width: 770px;
+    height: 168px ;
+    font-size: 30px;
+    
+    
+}
+
+.peragrap{
+    width: 740px;
+    font-size: 15px;
+    margin: 0 auto;
+    color: white;
+    margin: 5px 530px;
+    padding-top: 0px;
+
+}
+
+
+
+
+ .headline .fist-line{
+    color: white;
+}
+ .headline .secened-line{
+    color: #30B868;
+}
+
+.headline{
+    margin: 0 500px;
+   
+}
+
+.bbb{
+ margin: 15px 630px;
+ border: 0px;
+ display: flex;
+ gap: 16px;
+}
+
+
+.bbb .b-one{
+    width: 189px;
+    height: 30px;
+    border-radius: 3px;
+    border: none;
+    color: white;
+    background-color: #30B868;
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    gap: 3px;
+    font-size: 10px;
+
+}
+
+.bbb .b-two{
+    width: 180px;
+    border-color: white;
+    background: none;
+    color: white;
+    border-radius: 5px;
+    font-size: 13px;
+    padding: 4px;
+
+
+}
+
+.bbb .b-two .im{
+    width: 14px;
+    height: px;
+    color: white;
+    padding: px;
+
+
+}
+
+#ghhg{
+    background-color: #FBFBFB;
+  
+}
+
+.ar{
+    background-color: #F95555;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+
+
