@@ -23,6 +23,7 @@
     cursor: pointer;
 }
 
+
 /* dot   */
 .dot{
     width: 14px;
@@ -41,7 +42,9 @@
     border-radius: 1000px;
 
 }
-
+.btn:hover{
+    color:burlywood ;
+}
 
 /* this is useing for maneg rasio  */
 
